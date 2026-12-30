@@ -5,9 +5,9 @@ type: software
 version: "0.1.0"
 date-released: "2026-08-20"
 authors:
-  - family-names: "REPLACE_ME"
-    given-names: "REPLACE_ME"
-repository-code: "https://github.com/REPLACE_ME/financial-intent-reliability"
+  - family-names: "Amankwatia"
+    given-names: "Manuel Bobie"
+repository-code: "https://github.com/MBobie/financial-intent-reliability"
 abstract: >
   Reproducibility package for experiments on calibration, robustness,
   selective prediction, abstention, and benchmark provenance in financial

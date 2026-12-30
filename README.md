@@ -95,6 +95,13 @@ financial-intent-reliability/
     └── RELEASE_CHECKLIST.md
 ```
 
+## What is included so far
+
+- **Available:** the three experiment notebooks with their saved outputs, the metric, evaluation and perturbation code in `src/`, and the documentation in `docs/`.
+- **Not yet included:** split identifiers, frozen perturbation files, audit files, and standalone result tables and figures. The README in each of those folders describes what it is intended to hold.
+
+The notebooks were run in Google Colab and contain Google Drive paths, so change the project path near the top of each affected notebook before running it.
+
 ## Notebook order
 
 Run the notebooks in this order:
@@ -163,11 +170,11 @@ Important: do not commit model checkpoints, downloaded transformer caches, full 
 
 ## Citation
 
-Citation metadata is provided in [`CITATION.cff`](CITATION.cff). Replace the placeholder author names before making the repository public.
+Citation metadata is provided in [`CITATION.cff`](CITATION.cff).
 
 ## License
 
-The code scaffold is distributed under the MIT License. Dataset files are **not automatically covered by the code license** and remain subject to their original terms.
+The code is distributed under the [MIT License](LICENSE). Third-party datasets, pretrained models, embeddings and other externally sourced materials are **not covered by the code license** and remain subject to their original terms.
 
 ## Research status
 

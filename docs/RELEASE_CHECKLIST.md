@@ -5,10 +5,10 @@
 - [ ] Notebook filenames are final
 - [ ] Debug cells and temporary outputs are removed
 - [ ] No private Google Drive paths remain unless necessary and documented
-- [ ] No API keys, access tokens, passwords, or credentials are present
-- [ ] No model checkpoints or caches are committed
-- [ ] No full GloVe file is committed
-- [ ] `.gitignore` is active
+- [x] No API keys, access tokens, passwords, or credentials are present
+- [x] No model checkpoints or caches are committed
+- [x] No full GloVe file is committed
+- [x] `.gitignore` is active
 
 ## Data
 
@@ -29,9 +29,9 @@
 ## Metadata
 
 - [ ] README is accurate
-- [ ] `CITATION.cff` author names are filled in
-- [ ] GitHub URL is filled in
-- [ ] LICENSE author line is filled in
+- [x] `CITATION.cff` author names are filled in
+- [x] GitHub URL is filled in
+- [x] LICENSE author line is filled in
 - [ ] Repository version/tag is chosen
 
 ## Publication

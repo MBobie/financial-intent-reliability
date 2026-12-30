@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 [AUTHOR NAME(S)]
+Copyright (c) 2026 Manuel Bobie Amankwatia
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,7 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-Note: This license applies to repository code unless otherwise stated. Third-
-party datasets, pretrained models, embeddings, and other externally sourced
-materials remain subject to their original licenses and terms.
